@@ -21,12 +21,13 @@ Writing documentation for a full class can take A LOT of time. We do not expect 
 
 **Template:**
 ```
+> [!WARNING]
 > **Documentation incomplete**
+>
 > This page is not finished yet. Some sections or method pages may still be missing.
-{.is-warning}
 ```
 
-That is Wiki.js blockquote-plus-class syntax. MkDocs style `!!! warning` blocks do not render here, they come out as plain text.
+See [How to contribute](/contributing/how-to-contribute/#formatting) for more on info boxes.
 
 ## Page Location
 
@@ -79,11 +80,13 @@ Parameters should net yet be added to the title
 **`void Brutal.Numerics.bool2.CopyTo`**
 
 ### Last tested version
-To keep everyone on the same page, always include a version tag above the page title like this.
+To keep everyone on the same page, always include the KSA version you tested with in the block at the top of the file, like this. It is shown under the title.
 ```markdown
-<sub><sup>Tested with: **KSA Version 2025.11.4.2791**</sup></sub>
-# Title
-``` 
+---
+title: "struct Brutal.Numerics.bool2"
+testedWith: "2025.11.4.2791"
+---
+```
 
 ### Namespace and Assembly
 After the title, add a box in the following style containing the namesapce and dll assembly.
