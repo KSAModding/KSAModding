@@ -1,50 +1,43 @@
-> [!CAUTION]
-> # Important (Please read)
-> The new Wiki is using [Wiki.js](https://js.wiki/), therefore the old wiki is depericated. If you wish to still visit **the old wiki** go to [old.ksamodding.wiki](https://old.ksamodding.wiki).
+# KSA Modding Wiki
 
-# KSA Modding Wiki (Unofficial)
+Community documentation for modding **Kitten Space Agency**: parts, planets, star systems, shaders and code mods.
 
-This repository contains the source for an **unofficial, community-driven modding wiki** for _Kitten Space Agency (KSA)_.
+**Read it at [modding.kittenspaceagency.wiki](https://modding.kittenspaceagency.wiki)** · [Join the Discord](https://discord.gg/nt4fK4QuTz)
 
-The site is built with [MkDocs](https://www.mkdocs.org/) and the [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) theme, and is intended to be hosted on **GitHub Pages**.
+## Contribute
 
-## Goals
+Click **Edit page** at the bottom of any wiki page to change it in your browser. All you need is a GitHub account. [How to contribute](src/content/docs/contributing/how-to-contribute.md) explains editing, adding pages, images and info boxes.
 
-- Provide **beginner-friendly tutorials** for creating and installing mods.
-- Offer **deep technical documentation** for experienced modders and tool authors.
-- Become the **main reference** for KSA modding, including internals and advanced topics where appropriate.
+## Where things are
 
-## Getting started (local)
+| Path | What it is |
+|---|---|
+| `src/content/docs/` | The pages, as Markdown files. Each folder is a sidebar group, and new pages appear in the sidebar by themselves. |
+| `src/content/docs/<group>/images/` | The images used by that group's pages. |
+| `astro.config.mjs` | Site settings and the order of the sidebar groups. |
+| `redirects.json` | Old wiki addresses and the pages they lead to now. |
 
-1. Install Python 3 (if you don't have it already).
-2. Install dependencies:
+## Run it on your computer
 
-   ```bash
-   pip install mkdocs mkdocs-material
-   ```
+You only need this to change the site itself or to see a full preview. Install [Node.js](https://nodejs.org) 22.23.4 or newer, then run:
 
-3. Run the local dev server:
+```bash
+npm install
+npm run dev
+```
 
-   ```bash
-   mkdocs serve
-   ```
+Open the address it shows, usually `http://localhost:4321`. Search only works in a full build: run `npm run build`, then `npm run preview`.
 
-4. Open the URL shown in the terminal (usually `http://127.0.0.1:8000/`).
+## Publishing
 
-## Deploying to GitHub Pages
+Every pull request is built and checked for broken internal links. Merging into `main` publishes the wiki to GitHub Pages.
 
-A GitHub Actions workflow is included under `.github/workflows/deploy-docs.yml`.  
-Once configured with the correct permissions, it will build and deploy the site to the `gh-pages` branch whenever you push to `main`.
+The names in "Last edited by" come from the Git history, so builds need the full history (`fetch-depth: 0`).
 
-## Contributing
+The wiki is built with [Astro Starlight](https://starlight.astro.build). The previous MkDocs version is kept under the [`old-wiki`](https://github.com/KSAModding/KSAModding/tree/old-wiki) tag.
 
-Please see [`CONTRIBUTING.md`](CONTRIBUTING.md) for guidelines on how to propose changes or new pages.
+## License
 
-This is a curated project: contributions are welcome via pull requests and will be reviewed before merging.
+Content is licensed under [CC BY-NC-SA 4.0](LICENSE).
 
-## Disclaimer
-
-This project is **not** affiliated with or endorsed by the developers or publishers of Kitten Space Agency.
-
-All trademarks and copyrights are the property of their respective owners.
-
+This is an unofficial community project. It is not affiliated with or endorsed by the developers or publishers of Kitten Space Agency.
