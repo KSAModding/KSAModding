@@ -19,7 +19,7 @@ A maintainer reviews your change. Once it is merged, it appears on the wiki.
 
 ## Add a page
 
-1. Open the [folder with all pages](https://github.com/KSAModding/wiki/tree/main/src/content/docs) and go into the folder for the sidebar group your page belongs in, such as `guides` or `code`.
+1. Open the [folder with all pages](https://github.com/KSAModding/KSAModding/tree/main/src/content/docs) and go into the folder for the sidebar group your page belongs in, such as `guides` or `code`.
 2. Choose **Add file**, then **Create new file**. Name it in lowercase with dashes and end it with `.md`, such as `landing-legs.md`.
 3. Start the file with this block, then write your page below it:
 

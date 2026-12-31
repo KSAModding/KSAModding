@@ -23,10 +23,10 @@ export default defineConfig({
       favicon: '/favicon.png',
       customCss: ['./src/styles/custom.css'],
       lastUpdated: true,
-      editLink: { baseUrl: 'https://github.com/KSAModding/wiki/edit/main/' },
+      editLink: { baseUrl: 'https://github.com/KSAModding/KSAModding/edit/main/' },
       social: [
         { icon: 'discord', label: 'Discord', href: 'https://discord.gg/nt4fK4QuTz' },
-        { icon: 'github', label: 'GitHub', href: 'https://github.com/KSAModding' },
+        { icon: 'github', label: 'GitHub', href: 'https://github.com/KSAModding/KSAModding' },
       ],
       components: {
         LastUpdated: './src/components/LastUpdated.astro',
