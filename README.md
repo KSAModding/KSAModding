@@ -1,50 +1,12 @@
-> [!CAUTION]
-> # Important (Please read)
-> The new Wiki is using [Wiki.js](https://js.wiki/), therefore the old wiki is depericated. If you wish to still visit **the old wiki** go to [old.ksamodding.wiki](https://old.ksamodding.wiki).
+# KSA Modding Wiki
 
-# KSA Modding Wiki (Unofficial)
+Built with [Astro Starlight](https://starlight.astro.build). Pages are Markdown files in `src/content/docs/`.
 
-This repository contains the source for an **unofficial, community-driven modding wiki** for _Kitten Space Agency (KSA)_.
+- **Edit a page:** change its `.md` file.
+- **Add a page:** put a new `.md` file in the folder of its sidebar group. It appears in the sidebar by itself.
+- **Images:** put them in the `images` folder next to the page and write `![What it shows](./images/name.png)`.
+- **Info boxes:** start a quote with `> [!NOTE]`, `> [!TIP]` or `> [!WARNING]`.
 
-The site is built with [MkDocs](https://www.mkdocs.org/) and the [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) theme, and is intended to be hosted on **GitHub Pages**.
+Run it on your computer (needs Node.js 22.23.4 or newer): `npm install`, then `npm run dev`.
 
-## Goals
-
-- Provide **beginner-friendly tutorials** for creating and installing mods.
-- Offer **deep technical documentation** for experienced modders and tool authors.
-- Become the **main reference** for KSA modding, including internals and advanced topics where appropriate.
-
-## Getting started (local)
-
-1. Install Python 3 (if you don't have it already).
-2. Install dependencies:
-
-   ```bash
-   pip install mkdocs mkdocs-material
-   ```
-
-3. Run the local dev server:
-
-   ```bash
-   mkdocs serve
-   ```
-
-4. Open the URL shown in the terminal (usually `http://127.0.0.1:8000/`).
-
-## Deploying to GitHub Pages
-
-A GitHub Actions workflow is included under `.github/workflows/deploy-docs.yml`.  
-Once configured with the correct permissions, it will build and deploy the site to the `gh-pages` branch whenever you push to `main`.
-
-## Contributing
-
-Please see [`CONTRIBUTING.md`](CONTRIBUTING.md) for guidelines on how to propose changes or new pages.
-
-This is a curated project: contributions are welcome via pull requests and will be reviewed before merging.
-
-## Disclaimer
-
-This project is **not** affiliated with or endorsed by the developers or publishers of Kitten Space Agency.
-
-All trademarks and copyrights are the property of their respective owners.
-
+"Last edited by" comes from Git, so an automated build must check out the full history (`fetch-depth: 0`).

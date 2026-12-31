@@ -1,0 +1,29 @@
+---
+// "Last edited by <name> on <date>", read from the page's newest Git commit.
+// Only the author's name is read, never the email address.
+import { execFileSync } from 'node:child_process';
+
+const { lang, lastUpdated, entry } = Astro.locals.starlightRoute;
+
+let author = '';
+if (lastUpdated && entry.filePath) {
+  try {
+    author = execFileSync('git', ['log', '-1', '--format=%an', '--', entry.filePath], {
+      encoding: 'utf8',
+    }).trim();
+  } catch {
+    // Not a Git checkout: show the date alone.
+  }
+}
+---
+
+{
+  lastUpdated && (
+    <p>
+      {author ? <>Last edited by <strong>{author}</strong> on{' '}</> : <>Last edited on{' '}</>}
+      <time datetime={lastUpdated.toISOString()}>
+        {lastUpdated.toLocaleDateString(lang, { dateStyle: 'medium', timeZone: 'UTC' })}
+      </time>
+    </p>
+  )
+}

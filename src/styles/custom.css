@@ -1,0 +1,20 @@
+/* Colours from the KSA logo and the orbit artwork. */
+:root {
+  --sl-color-accent-low: #12304d;
+  --sl-color-accent: #2f7fc4;
+  --sl-color-accent-high: #a9d3f7;
+  --sl-color-black: #101722;
+  --sl-color-gray-6: #172130;
+  --sl-color-gray-5: #263348;
+}
+:root[data-theme='light'] {
+  --sl-color-accent-low: #d3e6f8;
+  --sl-color-accent: #1c65a6;
+  --sl-color-accent-high: #0f3557;
+  --sl-color-black: #ffffff;
+  --sl-color-gray-6: #eff4f9;
+  --sl-color-gray-5: #dfe7f0;
+}
+.site-title img {
+  border-radius: 0.375rem;
+}
