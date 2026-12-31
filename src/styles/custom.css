@@ -1,17 +1,20 @@
 /* In-Game UI: KSA's console windows. Palette, 8px/4px corners, 1px frames, bezel light and the
    JetBrains Mono interface font follow the game's own UI style (build 2026.12.16.6121).
+   The accent is the amber of the game's windows. Running text uses Atkinson Hyperlegible Next,
+   because long text in a monospace font is hard to read.
    No game fonts or art are included. */
 :root {
   --sl-font: "JetBrains Mono Variable";
   --sl-font-mono: "JetBrains Mono Variable";
+  --reading: "Atkinson Hyperlegible Next Variable", var(--sl-font-system);
   --panel: #121315;
   --raised: #1f2023;
   --inset: #0a0b0c;
   --hairline: #40444a;
   --frame: #474b52;
-  --muted: #8c939c;
-  --active: #b3b8bf;
-  --pending: #f2bf4d;
+  --accent: #f2bf4d;
+  --accent-soft: #f8d88f;
+  --caution: #ff9d42;
   --danger: #ff6352;
   --positive: #5cc980;
   --hi: #ffffff12;
@@ -35,8 +38,8 @@
   --sl-color-gray-6: #1f2023;
   --sl-color-black: #121315;
   --sl-color-accent-low: #3a2e14;
-  --sl-color-accent: #f2bf4d;
-  --sl-color-accent-high: #e4e7ea;
+  --sl-color-accent: var(--accent);
+  --sl-color-accent-high: var(--accent);
   --sl-color-text-invert: #121315;
   --sl-color-bg: var(--panel);
   --sl-color-bg-nav: var(--raised);
@@ -193,7 +196,7 @@ p.tested-with strong {
   }
 }
 .right-sidebar a[aria-current="true"] {
-  color: var(--pending);
+  color: var(--accent);
 }
 /* Nav rail */
 .sidebar-content .top-level > li {
@@ -237,19 +240,23 @@ p.tested-with strong {
 .sidebar-content [aria-current="page"],
 .sidebar-content [aria-current="page"]:is(:hover, :focus) {
   font-weight: 400;
-  color: var(--sl-color-white);
-  border-color: var(--active);
+  color: var(--accent);
+  border-color: var(--accent);
   background: linear-gradient(
     90deg,
-    color-mix(in srgb, var(--active) 24%, transparent),
+    color-mix(in srgb, var(--accent) 20%, transparent),
     transparent 70%
   );
 }
 /* Region headers: text, then a rule to the edge */
 .sl-markdown-content :is(h2, h3, h4):not(:where(.not-content *)) {
+  font-family: var(--__sl-font);
   font-weight: 500;
   line-height: 1.4;
-  color: var(--sl-color-white);
+  color: var(--accent);
+}
+.sl-markdown-content :is(h3, h4):not(:where(.not-content *)) {
+  color: var(--accent-soft);
 }
 .sl-markdown-content .level-h2 {
   display: flex;
@@ -272,14 +279,29 @@ p.tested-with strong {
   font-weight: 600;
   color: var(--sl-color-gray-1);
 }
+/* Running text */
+.sl-markdown-content {
+  font-family: var(--reading);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: #c3c7cc;
+}
+.sl-markdown-content a:not(:where(.not-content *)) {
+  color: var(--accent);
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 1px;
+  text-decoration-color: color-mix(in srgb, var(--accent) 55%, transparent);
+}
 .sl-markdown-content a:hover:not(:where(.not-content *)) {
-  color: var(--pending);
+  color: var(--accent-soft);
+  text-decoration-color: currentColor;
 }
 /* Inset wells */
 .sl-markdown-content code:not(:where(.not-content *)) {
   border-radius: 4px;
   box-shadow: 0 0 0 1px var(--hairline);
   padding: 0.05rem 0.35rem;
+  font-size: 0.875em;
 }
 .expressive-code {
   --ec-codeBg: var(--inset);
@@ -299,19 +321,20 @@ p.tested-with strong {
   color: var(--sl-color-gray-1);
 }
 .starlight-aside .starlight-aside__title {
+  font-family: var(--__sl-font);
   font-weight: 400;
   font-size: 0.8125rem;
   text-transform: uppercase;
 }
 .sl-markdown-content .starlight-aside--note {
-  --sl-color-asides-text-accent: var(--sl-color-white);
+  --sl-color-asides-text-accent: var(--accent);
 }
 .sl-markdown-content .starlight-aside--tip {
   --sl-color-asides-text-accent: var(--positive);
 }
 .sl-markdown-content .starlight-aside--caution {
-  --sl-color-asides-text-accent: var(--pending);
-  border-color: color-mix(in srgb, var(--pending) 50%, var(--frame));
+  --sl-color-asides-text-accent: var(--caution);
+  border-color: color-mix(in srgb, var(--caution) 50%, var(--frame));
 }
 .sl-markdown-content .starlight-aside--danger {
   --sl-color-asides-text-accent: var(--danger);
@@ -319,7 +342,7 @@ p.tested-with strong {
   background: color-mix(in srgb, var(--danger) 16%, var(--panel));
 }
 .sl-markdown-content .starlight-aside a {
-  color: var(--sl-color-white);
+  color: var(--accent);
 }
 .sl-markdown-content table {
   border: 1px solid var(--frame);
@@ -360,12 +383,18 @@ p.tested-with strong {
   color: var(--sl-color-gray-3);
 }
 .pagination-links a:hover {
-  border-color: var(--active);
+  border-color: var(--accent);
   background: color-mix(in srgb, var(--sl-color-white) 12%, var(--raised));
 }
 .pagination-links .link-title {
   font-size: 0.9375rem;
-  color: var(--sl-color-gray-1);
+}
+.pagination-links .link-title,
+.meta a {
+  color: var(--accent);
+}
+button[data-open-modal]:hover {
+  border-color: var(--accent);
 }
 dialog[aria-label="Search"] {
   background: var(--panel) !important;
