@@ -10,7 +10,7 @@ The 2026.10 builds added four part elements for high-energy propulsion: two new 
 > [!WARNING]
 > **This area is still moving.** The developers removed and reworked parts of it more than once in 2026.10, and have said interstellar travel will change again. Expect these elements to change.
 
-This page assumes you know how a normal engine is put together: a `<Rocket>` that names a core and a nozzle, wired up with `<FeedsFrom>` and `<ConsumerFeedWiring>`. See [Parts](/guides/parts/) for that. These elements go in the GameData block like any other engine element.
+This page assumes you know how a normal engine is put together: a `<Rocket>` that names a core and a nozzle, wired up with `<FeedsFrom>` and `<ConsumerFeedWiring>`. See [Part Functions](/guides/part-functions/#engine-propellant-flow) for that. These elements go in the GameData block like any other engine element.
 
 ## &lt;ThermalCore&gt;
 

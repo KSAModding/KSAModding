@@ -27,7 +27,9 @@ Community documentation for modding **Kitten Space Agency**: parts, planets, sta
 
 No programming needed. These are XML files and assets.
 
-- **[Parts](/guides/parts/)**: Engines, tanks, structure, and how a part is put together.
+- **[Parts](/guides/parts/)**: Making a part and how it is put together.
+- **[Part Functions](/guides/part-functions/)**: RCS thrusters, engine propellant flow and custom modules.
+- **[Modeling Pipeline](/pipelines/modeling-pipeline/)** and **[Texture Pipeline](/pipelines/texture-pipeline/)**: From Blender to the game.
 - **[Planets](/guides/planets/)**: Terrain, atmospheres, oceans and clouds.
 - **[System](/guides/system/)**: Building your own star system.
 - **[Multiple Star Systems](/guides/multiple-star-systems/)**: Binary stars, barycenters and stars at real distances.

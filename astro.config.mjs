@@ -39,6 +39,7 @@ export default defineConfig({
         group('Getting Started', 'getting-started'),
         group('Fundamentals', 'fundamentals'),
         group('Modding Guides', 'guides'),
+        group('Pipelines & Tools', 'pipelines'),
         group('Modding Guides - Code', 'code'),
         group('Modding Guides - GUI', 'gui'),
         group('XML', 'xml'),

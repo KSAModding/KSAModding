@@ -66,7 +66,7 @@ Bindings can now be mouse buttons as well as keys. `Input.BindingOf(action)` ret
 ### Other removals
 
 - `KeyHash` moved from `KSA.dll` to `Planet.Render.Core.dll`, still in the `KSA` namespace. Reference both.
-- `DecouplerTemplate` is gone. `Decoupler` is now only a module (see [Parts](/guides/parts/)).
+- `DecouplerTemplate` is gone. `Decoupler` is now only a module (see [Part Functions](/guides/part-functions/#elements-and-modules-of-a-part)).
 - `SimTime` and `SimTimeReference` are gone.
 - The `Font Size` and `ScreenSpaceParticles` settings were removed.
 

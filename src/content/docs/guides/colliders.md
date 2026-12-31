@@ -7,7 +7,7 @@ sidebar:
 
 Colliders are the shapes the physics engine uses for a part: for touching the ground, other parts and other vessels. They are separate from the visible mesh, and much simpler.
 
-Since the 2026.9 builds colliders matter more than before: parts break when contact pressure exceeds their crash tolerance, and a part's collider volume feeds into that tolerance (see [Parts](/guides/parts/)).
+Since the 2026.9 builds colliders matter more than before: parts break when contact pressure exceeds their crash tolerance, and a part's collider volume feeds into that tolerance (see [Part Functions](/guides/part-functions/#elements-and-modules-of-a-part)).
 
 ## The &lt;Collider&gt; module
 
