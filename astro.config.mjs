@@ -12,7 +12,7 @@ const group = (label, directory, collapsed = false) => ({
 });
 
 export default defineConfig({
-  site: 'https://ksamodding.wiki',
+  site: 'https://modding.kittenspaceagency.wiki',
   // Old Wiki.js addresses, so existing links keep working.
   redirects,
   integrations: [

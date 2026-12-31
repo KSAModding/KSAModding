@@ -2,7 +2,7 @@
 
 Community documentation for modding **Kitten Space Agency**: parts, planets, star systems, shaders and code mods.
 
-**Read it at [ksamodding.wiki](https://ksamodding.wiki)** · [Join the Discord](https://discord.gg/nt4fK4QuTz)
+**Read it at [modding.kittenspaceagency.wiki](https://modding.kittenspaceagency.wiki)** · [Join the Discord](https://discord.gg/nt4fK4QuTz)
 
 ## Contribute
 
