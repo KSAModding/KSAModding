@@ -21,7 +21,11 @@ export default defineConfig({
       description: 'Community documentation for modding Kitten Space Agency.',
       logo: { src: './src/assets/logo.png', alt: '' },
       favicon: '/favicon.png',
-      customCss: ['@fontsource-variable/jetbrains-mono/wght.css', './src/styles/custom.css'],
+      customCss: [
+        '@fontsource-variable/jetbrains-mono/wght.css', // titles, menus, headings, code
+        '@fontsource-variable/atkinson-hyperlegible-next/wght.css', // running text
+        './src/styles/custom.css',
+      ],
       // The wiki is dark only, so code blocks need just the dark colours.
       expressiveCode: { themes: ['starlight-dark'] },
       lastUpdated: true,
